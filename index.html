@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Dani 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>🌸 Bienvenida Dani 🌸</h1>
+  <p>Estas orquídeas son para ti...</p>
+
+  <button id="startBtn" onclick="mostrarAlbum()">🎁 Continuar</button>
+
+  <!-- Álbum de fotos -->
+  <div id="album">
+    <h2>🌟 Nuestros Primeras Fotitos 🌟</h2>
+    <h3>Me encanta pasar tiempo a tu lado, eres una mujer maravillosa, ¡ME ENCANTAS DANI!</h3>
+    <div class="galeria">
+      <img src="images/foto1.jpg" alt="Foto 1">
+      <img src="images/foto2.jpg" alt="Foto 2">
+      <img src="images/foto3.jpg" alt="Foto 3">
+    </div>
+    <button onclick="mostrarPropuesta()">💌 Siguiente</button>
+  </div>
+
+  <!-- Propuesta final -->
+  <div id="propuesta">
+    <h2>💖 ¿Quieres ser mi novia? 💖</h2>
+    <H3>Te reto a decir que si y a presionar el boton de NO (si no lo logras me debes un beso) </H3>
+    <button id="siBtn" onclick="alert('¡Me haces muy feliz, Dani! 💘')">Sí 💖</button>
+    <button id="noBtn" onmouseover="moverNo()" ontouchstart="moverNo()">No 😅</button>
+  </div>
+
+  <script src="ghina.js"></script>
+</body>
+</html>
